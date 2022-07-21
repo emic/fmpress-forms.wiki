@@ -147,7 +147,7 @@ FileMakerデータベースのフィールドを指定する場合は、タグ�
 - フィールドの割り当て: 左側のタグ名に対応するデータベースのフィールド名を入力します（日本語による指定が可能）
 
 バージョン1.2.0以降では、CF7で定義されている特別なメールタグのうち`[_remote_ip]`と`[_user_agent]`のみデータの保存先となるフィールド名を入力できるようになっています。登録が不要な場合には空欄のままで構いません。
-- [特別なメールタグ \| Contact Form 7 \[日本語\]](https://contactform7.com/ja/setting-up-mail/)
+- [特別なメールタグ \| Contact Form 7 \[日本語\]](https://contactform7.com/ja/special-mail-tags/)
 
 ## メールの設定
 
