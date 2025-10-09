@@ -7,8 +7,8 @@
 
 ## 仕様
 
-- バージョン19.1以降のClaris FileMaker Serverが稼働するサーバー
-- PHPバージョン7.4.0以降とWordPressが稼働するWebサーバー
+- Claris FileMaker Server 2024（v21.x）が稼働するサーバー
+- PHPバージョン8.1以降とWordPress 6.1が稼働するWebサーバー
 - バージョン5.5以降のCF7プラグインのインストール
 
 ## 価格とライセンス
@@ -22,9 +22,8 @@ CF7プラグインで作成したお問い合わせフォームなどのWebフ�
 
 ## サポートフォーラム
 
-弊社のWebサイトでFMPress Formsについて質問することができる[フォーラム](https://www.emic.co.jp/learning/forums/)を用意しています。
-
-このフォーラムのご利用には、弊社のeラーニングサービスである[エミックラーニング](https://www.emic.co.jp/learning/)へのご登録が必要です。FMPress Formsについて学習できるコンテンツも用意していますので、ぜひエミックラーニングにご登録ください（登録は無料です）。
+WordPress 公式プラグインのサポートフォーラムをご利用ください。  
+https://wordpress.org/support/plugin/fmpress-forms/
 
 もしもセキュリティ上の問題点が見つかった場合には、弊社[お問い合わせフォーム](https://www.emic.co.jp/contact/)よりご連絡ください。
 
